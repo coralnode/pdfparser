@@ -1,9 +1,0 @@
-{
-  "name": "pdfparser",
-  "user": "ubuntu",
-  "build": {
-    "dockerfile": "Dockerfile",
-    "context": "."
-  },
-  "install": "python3 -m venv .venv && ./.venv/bin/python -m pip install --upgrade pip setuptools wheel && ./.venv/bin/pip install -e \".[dev]\""
-}
